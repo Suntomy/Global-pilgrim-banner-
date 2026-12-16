@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#062b70">
+<title>Global Pilgrim</title>
+
+<style>
+:root {
+ --navy:#06245d;
+ --blue:#0759c7;
+ --gold:#f5bd36;
+ --paper:#f3f7ff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:#10264b;
+ background:var(--paper);
+}
+header{
+ position:sticky;
+ top:0;
+ z-index:10;
+ background:#061f55;
+ color:white;
+}
+.nav{
+ max-width:1200px;
+ margin:auto;
+ padding:15px 20px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:15px;
+}
+.brand{
+ color:white;
+ text-decoration:none;
+ font-size:21px;
+ font-weight:900;
+}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{
+ color:white;
+ text-decoration:none;
+ font-size:14px;
+ font-weight:bold;
+}
+.hero{
+ max-width:1500px;
+ margin:auto;
+ position:relative;
+ overflow:hidden;
+}
+.hero img{
+ width:100%;
+ display:block;
+}
+.logo-hotspot{
+ position:absolute;
+ right:1.8%;
+ top:2.5%;
+ width:37%;
+ height:19%;
+ cursor:pointer;
+}
+main{
+ max-width:1150px;
+ margin:auto;
+ padding:35px 20px 70px;
+}
+.intro{text-align:center;max-width:800px;margin:auto}
+.eyebrow{
+ color:#0870d8;
+ font-weight:bold;
+ letter-spacing:2px;
+}
+h1{font-size:clamp(28px,5vw,46px);color:var(--navy)}
+p{line-height:1.6}
+.actions{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:12px;
+ margin:25px 0 38px;
+}
+.btn{
+ border:0;
+ border-radius:30px;
+ padding:13px 21px;
+ font-weight:bold;
+ text-decoration:none;
+ cursor:pointer;
+}
+.primary{background:#0759c7;color:white}
+.secondary{background:white;color:#06245d;border:1px solid #c8d8f2}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:14px;
+}
+.tile,.panel{
+ background:white;
+ border:1px solid #dce7f8;
+ border-radius:17px;
+ padding:20px;
+}
+.tile h3,.panel h2{color:var(--navy)}
+.ico{font-size:27px}
+.tile p,.muted{color:#64748b;font-size:14px}
+.panel{margin-top:35px}
+.formrow{
+ display:grid;
+ grid-template-columns:1fr 1fr 2fr auto;
+ gap:10px;
+ margin-top:18px;
+}
+input,select{
+ width:100%;
+ padding:13px;
+ border:1px solid #c9d8ed;
+ border-radius:10px;
+ font-size:14px;
+}
+.status{margin-top:12px;color:#147044;font-size:13px}
+.records{display:grid;gap:12px;margin-top:20px}
+.record{
+ background:#f8fbff;
+ border:1px solid #dce7f8;
+ border-radius:12px;
+ padding:15px;
+}
+.record strong{overflow-wrap:anywhere;color:#0b347b}
+.tag{
+ background:#e6f1ff;
+ color:#0756ae;
+ padding:5px 9px;
+ border-radius:20px;
+ font-size:11px;
+ font-weight:bold;
+}
+.record button{
+ border:0;
+ background:#eaf1fb;
+ padding:8px 12px;
+ border-radius:8px;
+ cursor:pointer;
+}
+.empty{
+ padding:22px;
+ text-align:center;
+ color:#71819b;
+ border:1px dashed #cbd9ec;
+ border-radius:12px;
+}
+.notice{
+ background:#fff8e6;
+ border:1px solid #f1d99b;
+ border-radius:12px;
+ padding:14px;
+ font-size:13px;
+ color:#72520a;
+ margin-top:18px;
+}
+footer{
+ background:#041a46;
+ color:white;
+ padding:25px;
+ text-align:center;
+}
+footer a{color:#ffda72}
+@media(max-width:850px){
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .formrow{grid-template-columns:1fr 1fr}
+ .formrow button{grid-column:1/-1}
+}
+@media(max-width:520px){
+ .nav{flex-direction:column;align-items:flex-start}
+ .grid{grid-template-columns:1fr 1fr}
+ .formrow{grid-template-columns:1fr}
+ .formrow button{grid-column:auto}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+<a class="brand" href="#home">GLOBAL <span>PILGRIM</span></a>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#wallets">Wallet Registry</a>
+<a href="https://sites.super.myninja.ai/c7ecb530-d38e-4744-a5e3-a928ee45d53a/156eb5cb/index.html?_gl=1*1utk5kb*_gcl_au*MjAxNTQ5NDQxOS4xNzk2ODEyNDA4*_ga*NTc0OTA2MTU0LjE3OTY4MTI0MDc.*_ga_8NW18Q4WF2*czE3OTc0MTE2OTUkbzIkZzEkdDE3OTc0MTE4MDYkajE4JGwwJGg0OTU0MzcxOTM." target="_blank" rel="noopener">Open Global Pilgrim</a>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="home">
+<img src="global-pilgrim-banner.webp" alt="Global Pilgrim Mother Bank campaign">
+<a class="logo-hotspot"
+href="https://sites.super.myninja.ai/c7ecb530-d38e-4744-a5e3-a928ee45d53a/156eb5cb/index.html?_gl=1*1utk5kb*_gcl_au*MjAxNTQ5NDQxOS4xNzk2ODEyNDA4*_ga*NTc0OTA2MTU0LjE3OTY4MTI0MDc.*_ga_8NW18Q4WF2*czE3OTc0MTE2OTUkbzIkZzEkdDE3OTc0MTE4MDYkajE4JGwwJGg0OTU0MzcxOTM."
+target="_blank" rel="noopener" aria-label="Open Global Pilgrim"></a>
+</section>
+
+<main>
+
+<section class="intro">
+<div class="eyebrow">FINANCIAL HOPE FOR A BETTER TOMORROW</div>
+<h1>Together We Rise</h1>
+<p>
+Welcome to Global Pilgrim — a connected destination for
+financial services, banking, trading, mining and digital assets.
+</p>
+<div class="actions">
+<a class="btn primary"
+href="https://sites.super.myninja.ai/c7ecb530-d38e-4744-a5e3-a928ee45d53a/156eb5cb/index.html?_gl=1*1utk5kb*_gcl_au*MjAxNTQ5NDQxOS4xNzk2ODEyNDA4*_ga*NTc0OTA2MTU0LjE3OTY4MTI0MDc.*_ga_8NW18Q4WF2*czE3OTc0MTE2OTUkbzIkZzEkdDE3OTc0MTE4MDYkajE4JGwwJGg0OTU0MzcxOTM."
+target="_blank" rel="noopener">Visit Global Pilgrim</a>
+<a class="btn secondary" href="#wallets">Manage Wallets</a>
+</div>
+</section>
+
+<section id="services">
+<div class="grid">
+<article class="tile">
+<div class="ico">🏦</div>
+<h3>Banking</h3>
+<p>Banking information and financial services.</p>
+</article>
+<article class="tile">
+<div class="ico">📈</div>
+<h3>Trading</h3>
+<p>Trading wallet records and related services.</p>
+</article>
+<article class="tile">
+<div class="ico">⛏️</div>
+<h3>Mining</h3>
+<p>Mining wallet addresses and records.</p>
+</article>
+<article class="tile">
+<div class="ico">🌍</div>
+<h3>Global Transfers</h3>
+<p>Global financial service information.</p>
+</article>
+</div>
+</section>
+
+<section class="panel" id="wallets">
+<h2>Mining & Trading Wallet Registry</h2>
+<p class="muted">
+Register a public wallet address. Each address receives
+a separate record.
+</p>
+
+<form id="walletForm" class="formrow">
+
+<select id="walletType" required>
+<option value="Mining">Mining</option>
+<option value="Trading">Trading</option>
+</select>
+
+<input id="walletName"
+maxlength="60"
+placeholder="Wallet name (optional)">
+
+<input id="walletAddress"
+maxlength="220"
+placeholder="Enter public wallet address"
+required>
+
+<button class="btn primary" type="submit">
+Create Wallet Record
+</button>
+
+</form>
+
+<div class="status" id="status"></div>
+
+<div class="actions" style="justify-content:flex-start">
+<button class="btn secondary" id="exportBtn" type="button">
+Export Wallet Records
+</button>
+<button class="btn secondary" id="clearBtn" type="button">
+Clear Local Records
+</button>
+</div>
+
+<div class="records" id="records">
+<div class="empty">No wallet records yet.</div>
+</div>
+
+<div class="notice">
+<strong>Security notice:</strong>
+This registry stores public wallet addresses only.
+It does not create blockchain wallets or execute trades.
+Never enter private keys or recovery phrases.
+Records currently stay in this browser. Shared server-side
+folders require a secure backend and authentication.
+</div>
+</section>
+
+</main>
+
+<footer>
+<strong>GLOBAL PILGRIM</strong><br>
+Financial Hope for a Better Tomorrow<br>
+Together We Rise
+</footer>
+
+<script>
+(function(){
+
+const KEY="globalPilgrim.walletRegistry.v1";
+
+const form=document.getElementById("walletForm");
+const type=document.getElementById("walletType");
+const name=document.getElementById("walletName");
+const address=document.getElementById("walletAddress");
+const records=document.getElementById("records");
+const status=document.getElementById("status");
+
+function load(){
+ try{
+  return JSON.parse(localStorage.getItem(KEY)||"[]");
+ }catch(e){
+  return [];
+ }
+}
+
+function save(items){
+ localStorage.setItem(KEY,JSON.stringify(items));
+}
+
+function safe(value){
+ return String(value).replace(/[&<>"']/g,c=>({
+  "&":"&amp;",
+  "<":"&lt;",
+  ">":"&gt;",
+  '"':"&quot;",
+  "'":"&#39;"
+ }[c]));
+}
+
+function render(){
+
+ const items=load();
+ records.innerHTML="";
+
+ if(!items.length){
+  records.innerHTML='<div class="empty">No wallet records yet.</div>';
+  return;
+ }
+
+ items.slice().reverse().forEach(item=>{
+
+  const card=document.createElement("article");
+  card.className="record";
+
+  card.innerHTML=`
+   <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <strong>${safe(item.label||item.address)}</strong>
+    <span class="tag">${safe(item.type)}</span>
+   </div>
+   <p style="overflow-wrap:anywhere">
+    <code>${safe(item.address)}</code>
+   </p>
+   <small>Created: ${safe(item.created)}</small><br>
+   <button type="button">Delete Record</button>
+  `;
+
+  card.querySelector("button").addEventListener("click",()=>{
+   save(load().filter(x=>x.id!==item.id));
+   status.textContent="Wallet record deleted.";
+   render();
+  });
+
+  records.appendChild(card);
+ });
+
+}
+
+form.addEventListener("submit",function(e){
+
+ e.preventDefault();
+
+ const a=address.value.trim();
+
+ if(!a){
+  status.textContent="Enter a public wallet address.";
+  return;
+ }
+
+ const items=load();
+
+ const exists=items.some(x=>
+  x.address.toLowerCase()===a.toLowerCase()
+  && x.type===type.value
+ );
+
+ if(exists){
+  status.textContent="This wallet is already registered.";
+  return;
+ }
+
+ items.push({
+  id:Date.now().toString(36)+Math.random().toString(36).slice(2),
+  type:type.value,
+  label:name.value.trim(),
+  address:a,
+  created:new Date().toLocaleString()
+ });
+
+ save(items);
+ form.reset();
+
+ status.textContent="Wallet record created successfully.";
+ render();
+
+});
+
+document.getElementById("exportBtn").addEventListener("click",()=>{
+
+ const data=JSON.stringify({
+  service:"Global Pilgrim Wallet Registry",
+  exportedAt:new Date().toISOString(),
+  wallets:load()
+ },null,2);
+
+ const blob=new Blob([data],{type:"application/json"});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement("a");
+
+ a.href=url;
+ a.download="global-pilgrim-wallet-records.json";
+ a.click();
+
+ URL.revokeObjectURL(url);
+
+ status.textContent="Wallet records exported.";
+
+});
+
+document.getElementById("clearBtn").addEventListener("click",()=>{
+
+ if(confirm("Delete all wallet records saved in this browser?")){
+  localStorage.removeItem(KEY);
+  status.textContent="All local records cleared.";
+  render();
+ }
+
+});
+
+render();
+
+})();
+</script>
+
+</body>
+</html>
